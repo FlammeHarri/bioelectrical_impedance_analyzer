@@ -16,6 +16,6 @@ generator_AD9833::generator_AD9833(uint8_t _brocheFsync)
   // set frequency to 50 kHz
   //_ad9833.setFrequency(MD_AD9833::CHAN_0, 50000);
   
-  Serial.println(" I send a frequancy of 50 kHz with the AD9833");
+  Serial.println(" I send a frequancy of 50 kHz ");
   delay(1000);
 }
